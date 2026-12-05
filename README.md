@@ -1,6 +1,7 @@
 # CMPINF10-Final-Project
 
-Team name: Group 14
+Team name: 412 Ranked
+Canvas Group: 14
 
 Team member’s names and email addresses:
 
