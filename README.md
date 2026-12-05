@@ -1,7 +1,9 @@
 # CMPINF10-Final-Project
 
 Team name: 412 Ranked  
-Canvas Group: 14
+Canvas Group: 14  
+
+Final Repository: combined_metrics.ipnyb  
 
 Team member’s names and email addresses:
 
